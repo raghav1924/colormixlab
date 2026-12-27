@@ -12,3 +12,7 @@ Thank you for contributing to **ColorMixLab**!
    npm run build
    backend/.venv/bin/python -m unittest backend/test_api.py
    ```
+
+## Color Space Checklist
+
+- Verify `color-mix(in oklch, ...)` and `light-dark()` emit cleanly across CSS and Tailwind v4.
